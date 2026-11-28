@@ -444,9 +444,41 @@ h1 {
 }
 @media (max-width: 900px){
     .hero__inner{
-
+        flex-direction: column;
+        align-items: stretch;
     }
+    .hero__image{
+        width: 100%;
+    }
+    .steps__list{
+        flex-wrap: wrap;
+    }
+    .step{
+        flex: 1 1 35%;
+    }
+    .contact__inner{
+        flex-direction: column;
+        gap:24px;
+    }
+    .contact__form{
+        width: 100%;
+    }
+    
 }
 @media (max-width: 600px){
+    .container{
+        padding:0 16px;
+    }
+    .fleet, .prices, .steps, .reviews, .contact{padding: 64px 0;}
+    .hero{padding: 32px 0 64px;}
+     h1{font-size: 32px;}
+    .fleet__title, .prices__title,.steps__title, .step__number, .reviews__title, .contact__title{font-size: 24px;}
+    .car-card__name, .step__title,.review__author,.contact__value{font-size:20px;}
+
+    .hero__content .btn {
+        display:block;
+        text-align: center;
+    }
+    .hero__text{margin-bottom:24px;}
     
 }

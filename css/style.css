@@ -1,0 +1,435 @@
+:root {
+    --gold: #C9A24B;
+    --black: #0B0B0F;
+    --beige: #F4F1EA;
+    --white: #FFFFFF;
+    --line: rgba(11, 11, 15, 0.1);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+p,
+blockquote {
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    font-family: Montserrat, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background: var(--beige);
+    color: var(--black);
+}
+
+.container {
+    max-width: 1248px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul,
+ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 80px;
+    color: var(--beige);
+}
+
+.menu {
+    display: flex;
+    gap: 24px;
+}
+
+.header {
+    background: var(--black);
+
+}
+
+.btn {
+    background: var(--gold);
+    padding: 20px 32px;
+    color: var(--black);
+    border-radius: 8px;
+    font-weight: 700;
+    line-height: 1;
+    display: inline-block;
+}
+
+.btn--small {
+    padding: 16px 24px;
+}
+
+.logo {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1.2;
+}
+
+.header__phone {
+    line-height: 1;
+    font-weight: 700;
+}
+
+.hero {
+    background: var(--black);
+    padding: 80px 0;
+}
+
+.hero__inner {
+    display: flex;
+    align-items: center;
+    color: var(--beige);
+    gap: 24px;
+}
+
+h1 {
+    font-size: 56px;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.hero__content {
+    flex: 1;
+}
+
+.hero__text {
+    margin-bottom: 40px;
+    max-width: 486px;
+    opacity: 80%;
+}
+
+.hero__image {
+    border-radius: 16px;
+}
+
+.fleet {
+    padding: 80px 0;
+}
+
+.fleet__title {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 32px;
+}
+
+.fleet__list {
+    display: flex;
+    gap: 24px;
+
+}
+
+.car-card {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    background: var(--white);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.car-card__image {
+    width: 100%;
+}
+
+.car-card__name {
+    font-size: 24px;
+    line-height: 1.2;
+    margin-top: 24px;
+    padding: 0 24px;
+}
+
+.car-card__specs {
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 60%;
+    margin-top: 8px;
+    padding: 0 24px;
+    margin-bottom: 32px;
+}
+
+.car-card__bottom {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 24px 24px;
+    align-items: center;
+    margin-top: auto;
+
+}
+
+.car-card__price {
+    font-size: 16px;
+    line-height: 1;
+    font-weight: 700;
+}
+
+.fleet__btn {
+    display: inline-block;
+    border: 1px solid var(--black);
+    padding: 15px 24px;
+    font-size: 16px;
+    line-height: 1;
+    border-radius: 8px;
+    font-weight: 700;
+    margin-top: 32px;
+
+}
+
+.fleet__more {
+    text-align: center;
+}
+
+.prices {
+    padding: 80px 0;
+}
+
+.prices__title {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.prices__subtitle {
+    margin-bottom: 32px;
+}
+
+.prices__table th:first-child {
+    width: 32%;
+}
+
+.prices__table th:last-child {
+    width: 20%;
+}
+
+.prices__table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background: var(--white);
+}
+
+.prices__table th {
+    background: var(--black);
+    color: var(--white);
+    text-align: left;
+    font-size: 16px;
+    line-height: 1;
+    padding: 20px 24px;
+}
+
+.prices__table td {
+    padding: 16px 24px;
+    line-height: 1.5;
+    border-bottom: 1px solid var(--line);
+
+}
+
+.steps {
+    padding: 80px 0;
+    background: var(--black);
+    color: var(--beige);
+}
+
+.steps__list {
+    display: flex;
+    gap: 24px;
+}
+
+.step {
+    flex: 1;
+}
+
+.steps__title {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 32px;
+
+}
+
+.step__number {
+    display: block;
+    font-size: 40px;
+    line-height: 1.2;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.step__title {
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.step__text {
+    opacity: 70%;
+}
+
+.reviews {
+    padding: 80px 0;
+}
+
+.reviews__title {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 32px;
+}
+
+.reviews__cards {
+    display: flex;
+    gap: 24px;
+}
+
+.review {
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 24px;
+    background: var(--white);
+}
+
+.review__rating {
+    color: var(--gold);
+    margin-bottom: 16px;
+    line-height: 1;
+}
+
+.review__text {
+    margin-bottom: 16px;
+}
+
+.review__bottom {
+    margin-top: auto;
+}
+
+.review__author {
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.review__car {
+    opacity: 60%;
+}
+
+.contact {
+    padding: 80px 0;
+}
+
+.contact__title {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 32px;
+}
+
+.contact__inner {
+    display: flex;
+    gap: 10.5%;
+}
+
+.contact__form {
+
+    display: flex;
+    flex-direction: column;
+
+    width: 49%;
+}
+
+.contact__info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1;
+}
+
+.contact__input {
+    background: var(--white);
+    font: inherit;
+    border-radius: 8px;
+    padding: 0 15px;
+    border: 1px solid var(--line);
+    margin-bottom: 16px;
+    height: 48px;
+}
+
+.contact__input::placeholder {
+    opacity: 0.6;
+}
+
+.contact__btn {
+    border-radius: 8px;
+    border: none;
+    font: inherit;
+    line-height: 1;
+    background: var(--gold);
+    font-weight: 700;
+    margin-top: 8px;
+    padding: 16px 0;
+    color: var(--black);
+}
+
+.contact__item {
+    margin-bottom: 16 px;
+    font-style: normal;
+}
+
+.contact__label {
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 60%;
+    margin-bottom: 8px;
+}
+
+.contact__value {
+    display: inline-block;
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.footer {
+    background: var(--black);
+    padding: 32px 0;
+}
+
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__copy {
+    color: var(--beige);
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 60%;
+}

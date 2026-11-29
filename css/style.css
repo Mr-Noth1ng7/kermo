@@ -498,4 +498,9 @@ h1 {
     .prices__wrapper{
         overflow-x: auto;
     }
+
+    .step{flex:1 1 100%;}
+    .steps__title{margin-bottom:24px;}
+    .step__number, .step__title{margin-bottom: 8px;}
+    .step__text{max-width: 343px;}
 }

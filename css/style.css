@@ -503,4 +503,8 @@ h1 {
     .steps__title{margin-bottom:24px;}
     .step__number, .step__title{margin-bottom: 8px;}
     .step__text{max-width: 343px;}
+    .reviews__cards{overflow-x: auto;gap:16px;}
+    .review{flex:0 0 280px;padding:24px 16px;}
+    .reviews__title{margin-bottom: 24px;}
+
 }

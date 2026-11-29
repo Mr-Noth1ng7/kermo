@@ -68,7 +68,7 @@ img {
 
 .header {
     background: var(--black);
-
+    position: relative;
 }
 
 .btn {
@@ -95,6 +95,51 @@ img {
 .header__phone {
     line-height: 1;
     font-weight: 700;
+}
+
+.nav-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.burger {
+    display: none;
+    padding: 14px 8px;
+}
+
+.burger span,
+.burger span::before,
+.burger span::after {
+    display: block;
+    height: 3px;
+    width: 28px;
+    border-radius: 2px;
+    background: var(--beige);
+    transition: 0.3s;
+}
+
+.burger span::before,
+.burger span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+}
+
+.burger span {
+    position: relative;
+}
+
+
+.burger span::before {
+    top: -9px;
+}
+
+.burger span::after {
+    top: 9px;
 }
 
 .hero {
@@ -361,7 +406,7 @@ h1 {
 
     display: flex;
     flex-direction: column;
-    gap:16px;
+    gap: 16px;
     width: 49%;
 }
 
@@ -411,7 +456,7 @@ h1 {
 }
 
 .contact__value {
-    display:block;
+    display: block;
     width: fit-content;
     font-size: 24px;
     line-height: 1.2;
@@ -436,84 +481,250 @@ h1 {
     opacity: 60%;
 }
 
-@media (max-width: 1100px){
+@media (max-width: 1100px) {
     .fleet__list {
         flex-wrap: wrap;
     }
-    .car-card{
-        flex:0 1 45%;
+
+    .car-card {
+        flex: 0 1 45%;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .header__phone {
+        display: none;
+    }
+
+    .header .btn {
+        display: none;
+    }
+
+    .nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(11, 11, 15, 0.85);
+        backdrop-filter: blur(8px);
+        visibility: hidden;
+        opacity:0;
+        transition: 0.3s;
+        transform: translateY(-16px);
+    }
+
+    .nav-toggle:checked~.nav {
+        visibility: visible;
+        z-index: 10;
+        opacity:1;
+        transform: translateY(0);
+    }
+    .nav-toggle:checked~ .burger span{
+        background:transparent;
+    }
+    .nav-toggle:checked~ .burger span::before{
+        top:0;
+        transform:rotate(45deg);
+    }
+    .nav-toggle:checked~ .burger span::after{
+        top:0;
+        transform:rotate(-45deg);
+    }
+    .nav-toggle:focus-visible~.burger{
+        outline:2px solid var(--gold);
+    }
+    .menu {
+        flex-direction: column;
+        padding: 24px 16px;
+        gap: 24;
+
     }
 }
-@media (max-width: 900px){
-    .hero__inner{
+
+@media (max-width: 900px) {
+    .hero__inner {
         flex-direction: column;
         align-items: stretch;
     }
-    .hero__image{
+
+    .hero__image {
         width: 100%;
     }
-    .steps__list{
+
+    .steps__list {
         flex-wrap: wrap;
     }
-    .step{
+
+    .step {
         flex: 1 1 35%;
     }
-    .contact__inner{
+
+    .contact__inner {
         flex-direction: column;
-        gap:24px;
+        gap: 24px;
     }
-    .contact__form{
+
+    .contact__form {
         width: 100%;
     }
-    .prices__table th{padding:8px 4px;}
-    .prices__table td{padding:8px 4px;}
-    .prices__table th:last-child,.prices__table td:last-child{padding-right: 8px;}
-    .prices__table th:first-child, .prices__table td:first-child{padding-left: 8px;}
-    .prices__table th:last-child{width: auto;}
-}
-@media (max-width: 600px){
-    .container{
-        padding:0 16px;
+
+    .prices__table th {
+        padding: 8px 4px;
     }
-    .fleet, .prices, .steps, .reviews, .contact{padding: 64px 0;}
-    .hero{padding: 32px 0 64px;}
-     h1{font-size: 32px;}
-    .fleet__title, .prices__title,.steps__title, .step__number, .reviews__title, .contact__title, .footer__inner .logo{font-size: 24px;}
-    .car-card__name, .step__title,.review__author,.contact__value{font-size:20px;}
+
+    .prices__table td {
+        padding: 8px 4px;
+    }
+
+    .prices__table th:last-child,
+    .prices__table td:last-child {
+        padding-right: 8px;
+    }
+
+    .prices__table th:first-child,
+    .prices__table td:first-child {
+        padding-left: 8px;
+    }
+
+    .prices__table th:last-child {
+        width: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .fleet,
+    .prices,
+    .steps,
+    .reviews,
+    .contact {
+        padding: 64px 0;
+    }
+
+    .hero {
+        padding: 32px 0 64px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .fleet__title,
+    .prices__title,
+    .steps__title,
+    .step__number,
+    .reviews__title,
+    .contact__title,
+    .footer__inner .logo {
+        font-size: 24px;
+    }
+
+    .car-card__name,
+    .step__title,
+    .review__author,
+    .contact__value {
+        font-size: 20px;
+    }
 
     .hero__content .btn {
-        display:block;
+        display: block;
         text-align: center;
     }
-    .hero__text{margin-bottom:24px;}
 
-    .car-card{flex:1 1 100%;}
-    .fleet__btn{width: 100%;margin-top:24px;}
-    .car-card__name{margin-top: 16px;padding:0 16px;}
-    .car-card__specs{margin-bottom: 8px;padding:0 16px;}
-    .car-card__bottom{padding:0 16px 16px;}
+    .hero__text {
+        margin-bottom: 24px;
+    }
 
-    .prices__title{margin-bottom:8px;}
-    .prices__subtitle{margin-bottom:24px;}
-    .prices__table{min-width: 343px;}
-    .prices__wrapper{overflow-x: auto;}
+    .car-card {
+        flex: 1 1 100%;
+    }
 
-    .step{flex:1 1 100%;}
-    .steps__title{margin-bottom:24px;}
-    .step__number, .step__title{margin-bottom: 8px;}
-    .step__text{max-width: 343px;}
+    .fleet__btn {
+        width: 100%;
+        margin-top: 24px;
+    }
 
-    .reviews__cards{overflow-x: auto;gap:16px;}
-    .review{flex:0 0 280px;padding:24px 16px;}
-    .reviews__title{margin-bottom: 24px;}
+    .car-card__name {
+        margin-top: 16px;
+        padding: 0 16px;
+    }
 
-    .contact__title{margin-bottom: 24px;}
-    .contact__form{gap:24px;}
-    .contact__btn{margin-top:0;}
+    .car-card__specs {
+        margin-bottom: 8px;
+        padding: 0 16px;
+    }
 
-    .footer__inner{
+    .car-card__bottom {
+        padding: 0 16px 16px;
+    }
+
+    .prices__title {
+        margin-bottom: 8px;
+    }
+
+    .prices__subtitle {
+        margin-bottom: 24px;
+    }
+
+    .prices__table {
+        min-width: 343px;
+    }
+
+    .prices__wrapper {
+        overflow-x: auto;
+    }
+
+    .step {
+        flex: 1 1 100%;
+    }
+
+    .steps__title {
+        margin-bottom: 24px;
+    }
+
+    .step__number,
+    .step__title {
+        margin-bottom: 8px;
+    }
+
+    .step__text {
+        max-width: 343px;
+    }
+
+    .reviews__cards {
+        overflow-x: auto;
+        gap: 16px;
+    }
+
+    .review {
+        flex: 0 0 280px;
+        padding: 24px 16px;
+    }
+
+    .reviews__title {
+        margin-bottom: 24px;
+    }
+
+    .contact__title {
+        margin-bottom: 24px;
+    }
+
+    .contact__form {
+        gap: 24px;
+    }
+
+    .contact__btn {
+        margin-top: 0;
+    }
+
+    .footer__inner {
         flex-direction: column;
         align-items: flex-start;
-        gap:16px;
+        gap: 16px;
     }
 }

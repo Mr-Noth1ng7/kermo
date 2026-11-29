@@ -537,10 +537,11 @@ h1 {
     }
     .menu {
         flex-direction: column;
-        padding: 24px 16px;
-        gap: 24;
+        padding: 12px 16px;
+        gap:0;
 
     }
+    .menu a{display: block;padding:12px 0;}
 }
 
 @media (max-width: 900px) {

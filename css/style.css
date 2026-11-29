@@ -217,6 +217,7 @@ h1 {
 
 .prices__subtitle {
     margin-bottom: 32px;
+    opacity: 60%;
 }
 
 .prices__table th:first-child {
@@ -463,7 +464,11 @@ h1 {
     .contact__form{
         width: 100%;
     }
-    
+    .prices__table th{padding:8px 4px;}
+    .prices__table td{padding:8px 4px;}
+    .prices__table th:last-child,.prices__table td:last-child{padding-right: 8px;}
+    .prices__table th:first-child, .prices__table td:first-child{padding-left: 8px;}
+    .prices__table th:last-child{width: auto;}
 }
 @media (max-width: 600px){
     .container{
@@ -480,5 +485,17 @@ h1 {
         text-align: center;
     }
     .hero__text{margin-bottom:24px;}
+    .car-card{flex:1 1 100%;}
+    .fleet__btn{width: 100%;margin-top:24px;}
+    .car-card__name{margin-top: 16px;padding:0 16px;}
+    .car-card__specs{margin-bottom: 8px;padding:0 16px;}
     
+    .car-card__bottom{padding:0 16px 16px;}
+    .prices__title{margin-bottom:8px;}
+    .prices__subtitle{margin-bottom:24px;}
+    .prices__table{min-width: 343px;}
+    
+    .prices__wrapper{
+        overflow-x: auto;
+    }
 }

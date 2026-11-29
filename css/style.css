@@ -361,7 +361,7 @@ h1 {
 
     display: flex;
     flex-direction: column;
-
+    gap:16px;
     width: 49%;
 }
 
@@ -378,7 +378,7 @@ h1 {
     border-radius: 8px;
     padding: 0 15px;
     border: 1px solid var(--line);
-    margin-bottom: 16px;
+
     height: 48px;
 }
 
@@ -399,7 +399,7 @@ h1 {
 }
 
 .contact__item {
-    margin-bottom: 16 px;
+
     font-style: normal;
 }
 
@@ -411,7 +411,8 @@ h1 {
 }
 
 .contact__value {
-    display: inline-block;
+    display:block;
+    width: fit-content;
     font-size: 24px;
     line-height: 1.2;
     font-weight: 700;
@@ -485,26 +486,29 @@ h1 {
         text-align: center;
     }
     .hero__text{margin-bottom:24px;}
+
     .car-card{flex:1 1 100%;}
     .fleet__btn{width: 100%;margin-top:24px;}
     .car-card__name{margin-top: 16px;padding:0 16px;}
     .car-card__specs{margin-bottom: 8px;padding:0 16px;}
-    
     .car-card__bottom{padding:0 16px 16px;}
+
     .prices__title{margin-bottom:8px;}
     .prices__subtitle{margin-bottom:24px;}
     .prices__table{min-width: 343px;}
-    
-    .prices__wrapper{
-        overflow-x: auto;
-    }
+    .prices__wrapper{overflow-x: auto;}
 
     .step{flex:1 1 100%;}
     .steps__title{margin-bottom:24px;}
     .step__number, .step__title{margin-bottom: 8px;}
     .step__text{max-width: 343px;}
+
     .reviews__cards{overflow-x: auto;gap:16px;}
     .review{flex:0 0 280px;padding:24px 16px;}
     .reviews__title{margin-bottom: 24px;}
+
+    .contact__title{margin-bottom: 24px;}
+    .contact__form{gap:24px;}
+    .contact__btn{margin-top:0;}
 
 }

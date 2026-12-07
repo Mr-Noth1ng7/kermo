@@ -34,6 +34,9 @@ body {
     background: var(--beige);
     color: var(--black);
 }
+html {
+    scroll-behavior: smooth;
+}
 
 .container {
     max-width: 1248px;
@@ -85,11 +88,22 @@ img {
     font-weight: 700;
     line-height: 24px;
     display: inline-block;
-    transition: 0.2s;
+    transition: filter 0.2s ease, transform 0.2s ease;
 }
-.btn:hover{filter: brightness(1.1);}
-.btn:active{transform: scale(0.97);}
-.btn:focus-visible{outline:2px solid var(--gold);outline-offset: 2px;}
+
+.btn:hover {
+    filter: brightness(1.1);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.btn:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+}
+
 .btn--primary {
     background: var(--gold);
     color: var(--black);
@@ -220,6 +234,22 @@ h1 {
 
 .hero__image {
     border-radius: 16px;
+}
+
+.hero h1 {
+    animation: fade-up 0.6s ease-out both;
+}
+
+.hero__text {
+
+    animation: fade-up 0.6s ease-out both;
+    animation-delay: 0.4s;
+}
+
+.hero__content .btn {
+
+    animation: fade-up 0.6s ease-out both;
+    animation-delay: 0.6s;
 }
 
 .fleet {
@@ -593,6 +623,12 @@ textarea.contact__input {
     padding: var(--space-l);
     gap: var(--space-s);
     border: 2px solid transparent;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.plan:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
 }
 
 .plan .btn {
@@ -608,6 +644,18 @@ textarea.contact__input {
 .plan--featured {
     border: 2px solid var(--gold);
     box-shadow: var(--shadow);
+}
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @media (max-width: 1100px) {
@@ -737,7 +785,9 @@ textarea.contact__input {
         margin: 0 auto;
     }
 
-    .plan--featured{ order: -1;}
+    .plan--featured {
+        order: -1;
+    }
 }
 
 @media (max-width: 600px) {
@@ -872,11 +922,19 @@ textarea.contact__input {
         gap: var(--space-s);
     }
 
-    
+
 }
 
 @media (prefers-reduced-motion: reduce) {
     .hero__video {
         display: none;
     }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }   
 }

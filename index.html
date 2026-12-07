@@ -27,11 +27,13 @@
                     <li><a href="#prices">Ціни</a></li>
                     <li><a href="#steps">Як орендувати</a></li>
                     <li><a href="#reviews">Відгуки</a></li>
+                    <li><a href="#plans">Тарифи</a></li>
                     <li><a href="#contact">Контакти</a></li>
+                    
                 </ul>
             </nav>
             <a href="tel:+380671234567" class="header__phone">+38 (067) 123-45-67</a>
-            <a href="#contact" class="btn">Залишити заявку</a>
+            <a href="#contact" class="btn btn--primary">Залишити заявку</a>
         </div>
     </header>
     <main>
@@ -44,7 +46,7 @@
                     <h1>Оренда авто у Львові за 15 хвилин</h1>
                     <p class="hero__text">Від економ до преміум. Подача по місту безкоштовно, без застави для постійних
                         клієнтів</p>
-                    <a href="#contact" class="btn">Залишити заявку</a>
+                    <a href="#contact" class="btn btn--primary">Залишити заявку</a>
                 </div>
                 <img class="hero__image" src="img/hero-black-suv-parking.jpg"
                     alt="Чорний позашляховик Mercedes G-класу в підземному паркінгу" width="486" height="400">
@@ -61,7 +63,7 @@
                         <p class="car-card__specs">Автомат · Бензин · 5 місць</p>
                         <div class="car-card__bottom">
                             <p class="car-card__price">від 900 грн/доба</p>
-                            <a href="#contact" class="btn btn--small">Обрати</a>
+                            <a href="#contact" class="btn btn--primary btn--small">Обрати</a>
                         </div>
                     </article>
                     <article class="car-card">
@@ -72,7 +74,7 @@
                         <p class="car-card__specs">Автомат · Дизель · 5 місць</p>
                         <div class="car-card__bottom">
                             <p class="car-card__price">від 2 500 грн/доба</p>
-                            <a href="#contact" class="btn btn--small">Обрати</a>
+                            <a href="#contact" class="btn btn--primary btn--small">Обрати</a>
                         </div>
                     </article>
                     <article class="car-card">
@@ -83,11 +85,12 @@
                         <p class="car-card__specs">Автомат · Бензин · 5 місць</p>
                         <div class="car-card__bottom">
                             <p class="car-card__price">від 6 000 грн/доба</p>
-                            <a href="#contact" class="btn btn--small">Обрати</a>
+                            <a href="#contact" class="btn btn--primary btn--small">Обрати</a>
                         </div>
                     </article>
                 </div>
-                <div class="fleet__more"><a href="#prices" class="fleet__btn">Усі авто і ціни →</a></div>
+                <div class="fleet__more"><a href="#prices" class="btn btn--outline btn--small">Усі авто і ціни →</a>
+                </div>
 
             </div>
         </section>
@@ -99,11 +102,11 @@
                         <caption>Ціна за 1 добу оренди</caption>
                         <thead>
                             <tr>
-                                <th scope="col" >Авто</th>
-                                <th scope="col" >1–3 доби</th>
-                                <th scope="col" >4–9 діб</th>
-                                <th scope="col" >10–25 діб</th>
-                                <th scope="col" >26+ діб</th>
+                                <th scope="col">Авто</th>
+                                <th scope="col">1–3 доби</th>
+                                <th scope="col">4–9 діб</th>
+                                <th scope="col">10–25 діб</th>
+                                <th scope="col">26+ діб</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -115,7 +118,7 @@
                                 <td>900 грн</td>
                             </tr>
                             <tr>
-                               <th scope="row">Audi A6</th>
+                                <th scope="row">Audi A6</th>
                                 <td>2 600 грн</td>
                                 <td>2 450 грн</td>
                                 <td>2 300 грн</td>
@@ -209,6 +212,47 @@
                 </div>
             </div>
         </section>
+        <section class="plans" id="plans">
+            <div class="container">
+                <h2 class="plans__title">Тарифи</h2>
+                <div class="plans__list">
+                    <div class="plan">
+                        <h3 class="plan__title">Економ</h3>
+                        <p class="plan__price">від 900 грн/доба</p>
+                        <ul class="plan__features">
+                            <li>Подача по місту</li>
+                            <li>Базова страховка</li>
+                            <li>200 км/доба</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--primary">Обрати тариф</a>
+                    </div>
+                    <div class="plan plan--featured">
+                        <h3 class="plan__title">Бізнес</h3>
+                        <p class="plan__price">від 2 500 грн/доба</p>
+                        <ul class="plan__features">
+                            <li>Подача по місту</li>
+                            <li>КАСКО</li>
+                            <li>300 км/доба</li>
+                            <li>Без застави</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--primary">Обрати тариф</a>
+                    </div>
+                    <div class="plan">
+                        <h3 class="plan__title">Преміум</h3>
+                        <p class="plan__price">від 6 000 грн/доба</p>
+                        <ul class="plan__features">
+                            <li>Подача будь-куди у Львові</li>
+                            <li>КАСКО без франшизи</li>
+                            <li>Без обмеження км</li>
+                            <li>Без застави</li>
+                            <li>Персональний менеджер</li>
+
+                        </ul>
+                        <a href="#contact" class="btn btn--primary">Обрати тариф</a>
+                    </div>
+                </div>
+            </div>
+        </section>
         <section class="contact" id="contact">
             <div class="container">
                 <h2 class="contact__title">Залиште заявку</h2>
@@ -223,7 +267,7 @@
                             <input class="contact__input" id="phone" type="tel" name="phone" placeholder="Телефон"
                                 required pattern="\+380[0-9]{9}" title="Формат: +380XXXXXXXXX" autocomplete="tel">
                         </fieldset>
-                        <fieldset >
+                        <fieldset>
                             <legend>Деталі оренди</legend>
                             <label for="car">Авто</label>
                             <select class="contact__input" id="car" name="car" required>
@@ -238,7 +282,7 @@
                             <textarea class="contact__input" id="comment" name="comment"></textarea>
                         </fieldset>
 
-                        <button class="contact__btn" type="submit">Надіслати заявку</button>
+                        <button class="btn btn--primary contact__btn" type="submit">Надіслати заявку</button>
                     </form>
                     <address class="contact__info">
                         <div class="contact__item">

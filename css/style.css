@@ -3,6 +3,12 @@
     --black: #0B0B0F;
     --beige: #F4F1EA;
     --white: #FFFFFF;
+    --radius: 8px;
+    --space-xs: 8px;
+    --space-s: 16px;
+    --space-m: 24px;
+    --space-l: 32px;
+    --shadow: 0 8px 24px rgba(11, 11, 15, 0.12);
     --line: rgba(11, 11, 15, 0.1);
 }
 
@@ -63,7 +69,7 @@ img {
 
 .menu {
     display: flex;
-    gap: 24px;
+    gap: var(--space-m);
 }
 
 .header {
@@ -72,17 +78,32 @@ img {
 }
 
 .btn {
-    background: var(--gold);
-    padding: 20px 32px;
-    color: var(--black);
-    border-radius: 8px;
+
+    padding: 16px 32px;
+
+    border-radius: var(--radius);
     font-weight: 700;
-    line-height: 1;
+    line-height: 24px;
     display: inline-block;
+    transition: 0.2s;
+}
+.btn:hover{filter: brightness(1.1);}
+.btn:active{transform: scale(0.97);}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset: 2px;}
+.btn--primary {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.btn--outline {
+    background: transparent;
+    border: 1px solid var(--black);
+    color: var(--black);
 }
 
 .btn--small {
-    padding: 16px 24px;
+    padding: 8px 24px;
+    line-height: 32px;
 }
 
 .logo {
@@ -108,7 +129,7 @@ img {
 
 .burger {
     display: none;
-    padding: 14px 8px;
+    padding: 16px 8px;
 }
 
 .burger span,
@@ -178,13 +199,13 @@ img {
     display: flex;
     align-items: center;
     color: var(--beige);
-    gap: 24px;
+    gap: var(--space-m);
 }
 
 h1 {
     font-size: 56px;
     line-height: 1.2;
-    margin-bottom: 24px;
+    margin-bottom: var(--space-m);
 }
 
 .hero__content {
@@ -208,12 +229,12 @@ h1 {
 .fleet__title {
     font-size: 40px;
     line-height: 1.2;
-    margin-bottom: 32px;
+    margin-bottom: var(--space-l);
 }
 
 .fleet__list {
     display: flex;
-    gap: 24px;
+    gap: var(--space-m);
 
 }
 
@@ -243,7 +264,7 @@ h1 {
     opacity: 60%;
     margin-top: 8px;
     padding: 0 24px;
-    margin-bottom: 32px;
+    margin-bottom: var(--space-l);
 }
 
 .car-card__bottom {
@@ -261,20 +282,10 @@ h1 {
     font-weight: 700;
 }
 
-.fleet__btn {
-    display: inline-block;
-    border: 1px solid var(--black);
-    padding: 15px 24px;
-    font-size: 16px;
-    line-height: 1;
-    border-radius: 8px;
-    font-weight: 700;
-    margin-top: 32px;
-
-}
 
 .fleet__more {
     text-align: center;
+    margin-top: var(--space-l);
 }
 
 .prices {
@@ -284,11 +295,11 @@ h1 {
 .prices__title {
     font-size: 40px;
     line-height: 1.2;
-    margin-bottom: 16px;
+    margin-bottom: var(--space-s);
 }
 
 .prices__table caption {
-    margin-bottom: 32px;
+    margin-bottom: var(--space-l);
     opacity: 60%;
     text-align: left;
 }
@@ -314,7 +325,7 @@ h1 {
     text-align: left;
     font-size: 16px;
     line-height: 1;
-    padding: 20px 24px;
+    padding: 24px 24px;
 }
 
 .prices__table td,
@@ -350,7 +361,7 @@ h1 {
 
 .steps__list {
     display: flex;
-    gap: 24px;
+    gap: var(--space-m);
 }
 
 .step {
@@ -360,7 +371,7 @@ h1 {
 .steps__title {
     font-size: 40px;
     line-height: 1.2;
-    margin-bottom: 32px;
+    margin-bottom: var(--space-l);
 
 }
 
@@ -370,14 +381,14 @@ h1 {
     line-height: 1.2;
     color: var(--gold);
     font-weight: 700;
-    margin-bottom: 16px;
+    margin-bottom: var(--space-s);
 }
 
 .step__title {
     font-size: 24px;
     line-height: 1.2;
     font-weight: 700;
-    margin-bottom: 16px;
+    margin-bottom: var(--space-s);
 }
 
 .step__text {
@@ -391,12 +402,12 @@ h1 {
 .reviews__title {
     font-size: 40px;
     line-height: 1.2;
-    margin-bottom: 32px;
+    margin-bottom: var(--space-l);
 }
 
 .reviews__cards {
     display: flex;
-    gap: 24px;
+    gap: var(--space-m);
 }
 
 .review {
@@ -410,12 +421,12 @@ h1 {
 
 .review__rating {
     color: var(--gold);
-    margin-bottom: 16px;
+    margin-bottom: var(--space-s);
     line-height: 1;
 }
 
 .review__text {
-    margin-bottom: 16px;
+    margin-bottom: var(--space-s);
 }
 
 .review__bottom {
@@ -426,7 +437,7 @@ h1 {
     font-size: 24px;
     line-height: 1.2;
     font-weight: 700;
-    margin-bottom: 16px;
+    margin-bottom: var(--space-s);
 }
 
 .review__car {
@@ -443,7 +454,7 @@ h1 {
 .contact__title {
     font-size: 40px;
     line-height: 1.2;
-    margin-bottom: 32px;
+    margin-bottom: var(--space-l);
 }
 
 .contact__inner {
@@ -455,22 +466,22 @@ h1 {
 
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: var(--space-s);
     width: 49%;
 }
 
 .contact__info {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: var(--space-s);
     flex: 1;
 }
 
 .contact__input {
     background: var(--white);
     font: inherit;
-    border-radius: 8px;
-    padding: 0 15px;
+    border-radius: var(--radius);
+    padding: 0 16px;
     border: 1px solid var(--line);
 
     height: 48px;
@@ -481,15 +492,11 @@ h1 {
 }
 
 .contact__btn {
-    border-radius: 8px;
+
     border: none;
-    font: inherit;
-    line-height: 1;
-    background: var(--gold);
-    font-weight: 700;
-    margin-top: 8px;
-    padding: 16px 0;
-    color: var(--black);
+    margin-top: var(--space-xs);
+    font-family: inherit;
+    font-size: inherit;
 }
 
 .contact__item {
@@ -501,7 +508,7 @@ h1 {
     font-size: 14px;
     line-height: 1.5;
     opacity: 60%;
-    margin-bottom: 8px;
+    margin-bottom: var(--space-xs);
 }
 
 .contact__value {
@@ -524,7 +531,7 @@ h1 {
 .contact__form legend {
     font-weight: 700;
     font-size: 18px;
-    margin-bottom: 8px;
+    margin-bottom: var(--space-xs);
     padding: 0;
 }
 
@@ -560,6 +567,47 @@ textarea.contact__input {
     font-size: 14px;
     line-height: 1.5;
     opacity: 60%;
+}
+
+.plans {
+    padding: 80px 0;
+}
+
+.plans__title {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: var(--space-l);
+}
+
+.plans__list {
+    display: flex;
+    gap: var(--space-m);
+}
+
+.plan {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    background: var(--white);
+    border-radius: 16px;
+    padding: var(--space-l);
+    gap: var(--space-s);
+    border: 2px solid transparent;
+}
+
+.plan .btn {
+    margin-top: auto;
+    text-align: center;
+}
+
+.plan__price {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.plan--featured {
+    border: 2px solid var(--gold);
+    box-shadow: var(--shadow);
 }
 
 @media (max-width: 1100px) {
@@ -623,14 +671,14 @@ textarea.contact__input {
 
     .menu {
         flex-direction: column;
-        padding: 12px 16px;
+        padding: 16px 16px;
         gap: 0;
 
     }
 
     .menu a {
         display: block;
-        padding: 12px 0;
+        padding: 16px 0;
     }
 }
 
@@ -654,7 +702,7 @@ textarea.contact__input {
 
     .contact__inner {
         flex-direction: column;
-        gap: 24px;
+        gap: var(--space-m);
     }
 
     .contact__form {
@@ -662,11 +710,11 @@ textarea.contact__input {
     }
 
     .prices__table th {
-        padding: 8px 4px;
+        padding: 8px 8px;
     }
 
     .prices__table td {
-        padding: 8px 4px;
+        padding: 8px 8px;
     }
 
     .prices__table th:last-child,
@@ -682,6 +730,14 @@ textarea.contact__input {
     .prices__table th:last-child {
         width: auto;
     }
+
+    .plans__list {
+        flex-direction: column;
+        max-width: 480px;
+        margin: 0 auto;
+    }
+
+    .plan--featured{ order: -1;}
 }
 
 @media (max-width: 600px) {
@@ -728,17 +784,14 @@ textarea.contact__input {
     }
 
     .hero__text {
-        margin-bottom: 24px;
+        margin-bottom: var(--space-m);
     }
 
     .car-card {
         flex: 1 1 100%;
     }
 
-    .fleet__btn {
-        width: 100%;
-        margin-top: 24px;
-    }
+
 
     .car-card__name {
         margin-top: 16px;
@@ -746,7 +799,7 @@ textarea.contact__input {
     }
 
     .car-card__specs {
-        margin-bottom: 8px;
+        margin-bottom: var(--space-xs);
         padding: 0 16px;
     }
 
@@ -755,11 +808,11 @@ textarea.contact__input {
     }
 
     .prices__title {
-        margin-bottom: 8px;
+        margin-bottom: var(--space-xs);
     }
 
     .prices__subtitle {
-        margin-bottom: 24px;
+        margin-bottom: var(--space-m);
     }
 
     .prices__table {
@@ -775,12 +828,12 @@ textarea.contact__input {
     }
 
     .steps__title {
-        margin-bottom: 24px;
+        margin-bottom: var(--space-m);
     }
 
     .step__number,
     .step__title {
-        margin-bottom: 8px;
+        margin-bottom: var(--space-xs);
     }
 
     .step__text {
@@ -789,7 +842,7 @@ textarea.contact__input {
 
     .reviews__cards {
         overflow-x: auto;
-        gap: 16px;
+        gap: var(--space-s);
     }
 
     .review {
@@ -798,15 +851,15 @@ textarea.contact__input {
     }
 
     .reviews__title {
-        margin-bottom: 24px;
+        margin-bottom: var(--space-m);
     }
 
     .contact__title {
-        margin-bottom: 24px;
+        margin-bottom: var(--space-m);
     }
 
     .contact__form {
-        gap: 24px;
+        gap: var(--space-m);
     }
 
     .contact__btn {
@@ -816,8 +869,10 @@ textarea.contact__input {
     .footer__inner {
         flex-direction: column;
         align-items: flex-start;
-        gap: 16px;
+        gap: var(--space-s);
     }
+
+    
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -145,25 +145,28 @@ img {
 .hero {
     background: var(--black);
     padding: 80px 0;
-    position:relative;
+    position: relative;
     overflow: hidden;
 }
-.hero::before{
+
+.hero::before {
     content: "";
-    position:absolute;
-    inset: 0;                                        
-    background: rgba(11, 11, 15, 0.7);    
-    z-index:1;
+    position: absolute;
+    inset: 0;
+    background: rgba(11, 11, 15, 0.7);
+    z-index: 1;
 }
-.hero .container{
+
+.hero .container {
     position: relative;
-    z-index:2;
+    z-index: 2;
 }
-.hero__video{
+
+.hero__video {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    position:absolute;
+    position: absolute;
     inset: 0;
     filter: blur(8px);
     transform: scale(1.05);
@@ -284,9 +287,10 @@ h1 {
     margin-bottom: 16px;
 }
 
-.prices__subtitle {
+.prices__table caption {
     margin-bottom: 32px;
     opacity: 60%;
+    text-align: left;
 }
 
 .prices__table th:first-child {
@@ -304,7 +308,7 @@ h1 {
     background: var(--white);
 }
 
-.prices__table th {
+.prices__table thead th {
     background: var(--black);
     color: var(--white);
     text-align: left;
@@ -313,33 +317,37 @@ h1 {
     padding: 20px 24px;
 }
 
-.prices__table td {
+.prices__table td,
+.prices__table tbody th {
     padding: 16px 24px;
     line-height: 1.5;
     border-bottom: 1px solid var(--line);
-
+    text-align: left;
 }
 
 .steps {
-     padding: 80px 0;
+    padding: 80px 0;
     color: var(--beige);
-    background-color: var(--black);           
-    background-image: url("../img/bg-night-road.jpg"); 
-    background-size: cover;                      
+    background-color: var(--black);
+    background-image: url("../img/bg-night-road.jpg");
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    position: relative;         
+    position: relative;
 }
+
 .steps::before {
-    content: '';                                 
+    content: '';
     position: absolute;
-    inset: 0;                                        
-    background: rgba(11, 11, 15, 0.7);           
+    inset: 0;
+    background: rgba(11, 11, 15, 0.7);
 }
+
 .steps .container {
     position: relative;
-    z-index: 1  ;                                  
+    z-index: 1;
 }
+
 .steps__list {
     display: flex;
     gap: 24px;
@@ -427,8 +435,8 @@ h1 {
 
 .contact {
     padding: 80px 0;
-   
-    
+
+
 }
 
 
@@ -504,6 +512,38 @@ h1 {
     font-weight: 700;
 }
 
+.contact__form fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact__form legend {
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 8px;
+    padding: 0;
+}
+
+textarea.contact__input {
+    height: 120px;
+    padding: 16px;
+
+}
+
+.contact__input:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+}
+
+.contact__input:user-invalid {
+    border-color: #D64545;
+    border-width: 2px;
+}
+
 .footer {
     background: var(--black);
     padding: 32px 0;
@@ -551,7 +591,7 @@ h1 {
         background: rgba(11, 11, 15, 0.85);
         backdrop-filter: blur(8px);
         visibility: hidden;
-        opacity:0;
+        opacity: 0;
         transition: 0.3s;
         transform: translateY(-16px);
     }
@@ -559,30 +599,39 @@ h1 {
     .nav-toggle:checked~.nav {
         visibility: visible;
         z-index: 10;
-        opacity:1;
+        opacity: 1;
         transform: translateY(0);
     }
-    .nav-toggle:checked~ .burger span{
-        background:transparent;
+
+    .nav-toggle:checked~.burger span {
+        background: transparent;
     }
-    .nav-toggle:checked~ .burger span::before{
-        top:0;
-        transform:rotate(45deg);
+
+    .nav-toggle:checked~.burger span::before {
+        top: 0;
+        transform: rotate(45deg);
     }
-    .nav-toggle:checked~ .burger span::after{
-        top:0;
-        transform:rotate(-45deg);
+
+    .nav-toggle:checked~.burger span::after {
+        top: 0;
+        transform: rotate(-45deg);
     }
-    .nav-toggle:focus-visible~.burger{
-        outline:2px solid var(--gold);
+
+    .nav-toggle:focus-visible~.burger {
+        outline: 2px solid var(--gold);
     }
+
     .menu {
         flex-direction: column;
         padding: 12px 16px;
-        gap:0;
+        gap: 0;
 
     }
-    .menu a{display: block;padding:12px 0;}
+
+    .menu a {
+        display: block;
+        padding: 12px 0;
+    }
 }
 
 @media (max-width: 900px) {
@@ -714,7 +763,7 @@ h1 {
     }
 
     .prices__table {
-        min-width: 343px;
+        min-width: 600px;
     }
 
     .prices__wrapper {
@@ -770,6 +819,7 @@ h1 {
         gap: 16px;
     }
 }
+
 @media (prefers-reduced-motion: reduce) {
     .hero__video {
         display: none;

@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
         content="Оренда авто у Львові від економ до преміум. Безкоштовна подача по місту, без застави для постійних клієнтів. Ціни від 900 грн на добу, оформлення за 15 хв.">
+    <meta name="color-scheme" content="only light">
     <title>Кермо - оренда авто у Львові</title>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
@@ -65,7 +66,8 @@
                     </article>
                     <article class="car-card">
                         <img class="car-card__image" src="img/bmw-5-series.jpg"
-                            alt="Чорний седан BMW 5 Series в підземному паркінгу" width="384" height="240" loading="lazy">
+                            alt="Чорний седан BMW 5 Series в підземному паркінгу" width="384" height="240"
+                            loading="lazy">
                         <h3 class="car-card__name">BMW 5 Series</h3>
                         <p class="car-card__specs">Автомат · Дизель · 5 місць</p>
                         <div class="car-card__bottom">
@@ -75,7 +77,8 @@
                     </article>
                     <article class="car-card">
                         <img class="car-card__image" src="img/mercedes-g-class.jpg"
-                            alt="Чорний позашляховик Mercedes G-класу в підземному паркінгу" width="384" height="240" loading="lazy">
+                            alt="Чорний позашляховик Mercedes G-класу в підземному паркінгу" width="384" height="240"
+                            loading="lazy">
                         <h3 class="car-card__name">Mercedes G-Class</h3>
                         <p class="car-card__specs">Автомат · Бензин · 5 місць</p>
                         <div class="car-card__bottom">
@@ -91,49 +94,49 @@
         <section class="prices" id="prices">
             <div class="container">
                 <h2 class="prices__title">Ціни</h2>
-                <p class="prices__subtitle">Ціна за 1 добу оренди</p>
                 <div class="prices__wrapper">
                     <table class="prices__table">
+                        <caption>Ціна за 1 добу оренди</caption>
                         <thead>
                             <tr>
-                                <th>Авто</th>
-                                <th>1–3 доби</th>
-                                <th>4–9 діб</th>
-                                <th>10–25 діб</th>
-                                <th>26+ діб</th>
+                                <th scope="col" >Авто</th>
+                                <th scope="col" >1–3 доби</th>
+                                <th scope="col" >4–9 діб</th>
+                                <th scope="col" >10–25 діб</th>
+                                <th scope="col" >26+ діб</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Skoda Octavia</td>
+                                <th scope="row">Skoda Octavia</th>
                                 <td>1 100 грн</td>
                                 <td>1 000 грн</td>
                                 <td>950 грн</td>
                                 <td>900 грн</td>
                             </tr>
                             <tr>
-                                <td>Audi A6</td>
+                               <th scope="row">Audi A6</th>
                                 <td>2 600 грн</td>
                                 <td>2 450 грн</td>
                                 <td>2 300 грн</td>
                                 <td>2 200 грн</td>
                             </tr>
                             <tr>
-                                <td>BMW 5 Series</td>
+                                <th scope="row">BMW 5 Series</th>
                                 <td>3 000 грн</td>
                                 <td>2 800 грн</td>
                                 <td>2 650 грн</td>
                                 <td>2 500 грн</td>
                             </tr>
                             <tr>
-                                <td>Range Rover Sport</td>
+                                <th scope="row">Range Rover Sport</th>
                                 <td>5 200 грн</td>
                                 <td>4 900 грн</td>
                                 <td>4 600 грн</td>
                                 <td>4 300 грн</td>
                             </tr>
                             <tr>
-                                <td>Mercedes G-Class</td>
+                                <th scope="row">Mercedes G Class</th>
                                 <td>7 500 грн</td>
                                 <td>7 000 грн</td>
                                 <td>6 500 грн</td>
@@ -210,11 +213,30 @@
             <div class="container">
                 <h2 class="contact__title">Залиште заявку</h2>
                 <div class="contact__inner">
-                    <form class="contact__form" action="#">
-                        <input class="contact__input" type="text" name="name" placeholder="Ваше ім'я"
-                            autocomplete="name">
-
-                        <input class="contact__input" type="tel" name="phone" placeholder="Телефон" autocomplete="tel">
+                    <form class="contact__form" action="https://formspree.io/f/moewvjva" method="post">
+                        <fieldset>
+                            <legend>Контактні дані</legend>
+                            <label for="name">Ваше ім'я</label>
+                            <input class="contact__input" id="name" type="text" name="name" placeholder="Ваше ім'я"
+                                required autocomplete="name">
+                            <label for="phone">Телефон</label>
+                            <input class="contact__input" id="phone" type="tel" name="phone" placeholder="Телефон"
+                                required pattern="\+380[0-9]{9}" title="Формат: +380XXXXXXXXX" autocomplete="tel">
+                        </fieldset>
+                        <fieldset >
+                            <legend>Деталі оренди</legend>
+                            <label for="car">Авто</label>
+                            <select class="contact__input" id="car" name="car" required>
+                                <option value="">Оберіть авто</option>
+                                <option value="skoda">Skoda Octavia</option>
+                                <option value="bmw-5-series">BMW 5 Series</option>
+                                <option value="mercedes-g-class">Mercedes G Class</option>
+                            </select>
+                            <label for="date">Дата початку</label>
+                            <input class="contact__input" type="date" id="date" name="date" required>
+                            <label for="comment">Коментар</label>
+                            <textarea class="contact__input" id="comment" name="comment"></textarea>
+                        </fieldset>
 
                         <button class="contact__btn" type="submit">Надіслати заявку</button>
                     </form>
